@@ -46,6 +46,11 @@ dependencies {
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
+    // WorkManager
+    implementation("androidx.work:work-runtime-ktx:2.12.0")
+
+    // Coil 3 for Jetpack Compose
+    implementation("io.coil-kt.coil3:coil-compose:3.6.3")
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
